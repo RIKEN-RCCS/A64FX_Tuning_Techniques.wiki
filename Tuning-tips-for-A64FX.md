@@ -1,4 +1,4 @@
-* Fujitsu compilers vectorizes only the innermost loop. The `fullunroll_pre_simd` pragma might be useful to vectorize outer loops.
+* Fujitsu compilers vectorize only the innermost loop. The `fullunroll_pre_simd` pragma might be useful to vectorize the outer loops.
 
 ```
 for (i = 0; i < n; i++) {
