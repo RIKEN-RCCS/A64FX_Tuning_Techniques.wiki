@@ -1,5 +1,3 @@
-Tuning tips for A64FX:
-
 * Fujitsu compilers vectorizes only the innermost loop. The `fullunroll_pre_simd` pragma might be useful to vectorize outer loops.
 
 ```
